@@ -107,6 +107,8 @@ html:not(.js-motion) .hero-light:before,html:not(.js-motion) .hero-light:after,h
 
 /* Three clear ways to help, with the same blue as the brand. */
 .section { padding-block: 108px 112px; }
+/* Sections open flush under the bar; the page's extra scroll padding is only there to keep focused elements clear of it. */
+.section,.contact-section { scroll-margin-top: -22px; }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; margin-bottom: 46px; }
 .section-eyebrow { color: #54708a; }
 .section-heading h2 { margin-top: 15px; font-size: clamp(46px,5.5vw,70px); font-weight: 550; line-height: 1.04; letter-spacing: -.065em; }

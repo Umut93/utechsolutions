@@ -155,6 +155,12 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll(".hero, .process-section").forEach(section => resting.observe(section));
 }
 
+// A service link opens a mail with its subject filled in. The page moves to the contact card as well, so the address is at hand where no mail program answers.
+const contact = document.getElementById("contact");
+document.querySelectorAll(".service-link[href^='mailto:']").forEach(link => {
+  link.addEventListener("click", () => contact?.scrollIntoView());
+});
+
 // Copying the address is offered where the clipboard is available; if the browser refuses, the address is selected instead.
 document.querySelectorAll("[data-copy]").forEach(button => {
   if (!navigator.clipboard?.writeText) return;
