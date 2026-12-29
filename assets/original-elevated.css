@@ -203,6 +203,13 @@ html:not(.motion-paused) .service-card:hover .ill-bar { transform: scaleX(calc(1
 .step p { margin-top: 14px; max-width: 290px; min-height: 3.5em; font-size: 15px; line-height: 1.75; color: #4f6577; }
 .step-note { display: block; margin-top: 24px; color: #2f5f83; font-size: 14px; font-weight: 600; }
 
+/* Who you talk to: one person, plainly introduced. */
+.about-section { background: #fcfdff; }
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; }
+.about-statement { font-size: clamp(27px,3.1vw,42px); font-weight: 550; line-height: 1.2; letter-spacing: -.04em; text-wrap: balance; }
+.about-copy { display: grid; gap: 18px; max-width: 560px; padding-top: 6px; color: #4f6577; font-size: 16px; line-height: 1.75; }
+.about-copy strong { color: var(--ink); font-weight: 650; }
+
 /* A direct invitation, with an easy-to-find email address. */
 .contact-section { padding-block: 93px; background: radial-gradient(50% 70% at 74% 50%,#13529466,transparent 70%),#102438; color: #eef5fc; }
 .contact-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 12%; }
@@ -306,6 +313,8 @@ html:not(.motion-paused) .service-card:hover .ill-bar { transform: scaleX(calc(1
   .step p { font-size: 14px; min-height: 5.25em; }
   .step-note { font-size: 13px; }
   .step-marker { --reach: 14px; }
+  .about-inner { gap: 32px; }
+  .about-copy { padding-top: 2px; font-size: 15px; }
   .contact-section { padding-block: 70px; }
   .contact-inner { gap: 30px; }
   .contact-copy h2 { font-size: 61px; }
@@ -378,6 +387,8 @@ html:not(.motion-paused) .service-card:hover .ill-bar { transform: scaleX(calc(1
   .step h3 { font-size: 25px; }
   .step p { font-size: 15px; min-height: 0; margin-top: 11px; max-width: 320px; }
   .step-note { font-size: 14px; margin-top: 15px; }
+  .about-inner { grid-template-columns: 1fr; gap: 20px; }
+  .about-copy { padding-top: 0; font-size: 16px; }
   .contact-section { padding-block: 59px; background: radial-gradient(90% 40% at 50% 70%,#13529466,transparent 70%),#102438; }
   .contact-inner { grid-template-columns: 1fr; gap: 32px; }
   .contact-copy h2 { font-size: 67px; margin-top: 13px; }
@@ -407,7 +418,7 @@ html:not(.motion-paused) .service-card:hover .ill-bar { transform: scaleX(calc(1
 /* Dark mode: the hero's navy runs through the page, stepping from deep to lit towards contact. */
 @media (prefers-color-scheme: dark) {
   :root { --ink: #e8f0f7; }
-  body,.services-section { background: #0b1620; }
+  body,.services-section,.about-section { background: #0b1620; }
   ::selection { background: #1f639f; color: #fff; }
   :focus-visible,.services-section :focus-visible { outline-color: #72bfff; }
   .section-eyebrow { color: #8aa3b9; }
@@ -431,4 +442,5 @@ html:not(.motion-paused) .service-card:hover .ill-bar { transform: scaleX(calc(1
   .step-marker:after,.step:before { background-color: #28405a; }
   .step-marker:before { background: linear-gradient(90deg,transparent,#d6ecff); }
   .step-note { color: #7fbbea; }
+  .about-copy { color: #a2b4c5; }
 }
